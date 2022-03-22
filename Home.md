@@ -1,1 +1,14 @@
-# Welcome to the Final DevOps Project wiki!
+# Final DevOps Project wiki!
+
+## Summary
+
+...
+
+## Content
+
+...
+
+## Questions? 
+
+- Telegram - ...
+- Email    - ...
