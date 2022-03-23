@@ -4,7 +4,8 @@
 
 ## Summary
 
-...
+// TODO: [issue](https://github.com/kh-elbrus/exadel-final-project/issues/2)
+
 
 ![Concept](./src/home/concept.png)
 
