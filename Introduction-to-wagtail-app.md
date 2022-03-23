@@ -1,1 +1,0 @@
-## Django based web app - Wagtail 
