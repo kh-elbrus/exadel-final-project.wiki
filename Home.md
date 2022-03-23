@@ -2,7 +2,7 @@
 
 # Final DevOps Project wiki
 
-![Banner](https://topdev.vn/blog/wp-content/uploads/2019/02/devops-cycle.png)
+![Banner](https://blog.aspiresys.com/wp-content/uploads/2019/09/Kubernetes-in-DevOps-is-the-future-of-agility-in-business.jpg)
 
 </div>
 
