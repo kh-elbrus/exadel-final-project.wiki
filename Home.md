@@ -24,8 +24,8 @@
 | :---: | :------------------------------------------------------------------------: | :------: |
 |   1   |                              Git integration                               |  `Done`  |
 |   2   |                           Setup/configure CI/CD                            |          |
-|   3   |                   Application/s should be containerized                    |          |
-|   4   |               Scheduled backups for DB and all critical data               |          |
+|   3   |                   Application/s should be containerized                    |  `Done`  |
+|   4   |               Scheduled backups for DB and all critical data               |  `Done`  |
 |   5   |                  Logging and monitoring for your services                  |          |
 |   6   |                                  Security                                  |          |
 |   7   |                     Use Kubernetes as an orchestration                     |          |
