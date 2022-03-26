@@ -1,6 +1,6 @@
 ## Wagtail
 
-![Banner](https://twilio-cms-prod.s3.amazonaws.com/original_images/django-dark.png)
+![Banner](https://yasoob.me/images/fci_docker/header.png)
 
 ### What is it
 
