@@ -1,6 +1,6 @@
 ## AWS instance 
 
-![AWS](https://mms.businesswire.com/media/20211130005974/en/931541/22/AWS_logo_RGB.jpg)
+![Banner](https://www.ingrammicro.com.br/portal/wp-content/uploads/2019/10/banner-imnews-aws-e1571669988971-1030x405.png)
 
 ### General 
 
