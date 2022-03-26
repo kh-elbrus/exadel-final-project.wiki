@@ -23,20 +23,24 @@ This is our built architecture. Our team execute the terraform code and uses the
   - `OS: Ubuntu 20.04` - Web App
   - `OS: CentOS` - Jenkins
   - `OS: CentOS` - Grafana
-- eip
-- security group
-- internet gateway 
-- route table 
+- `eip` - elastic ip
+- `security group`
+  - `incoming access`:
+    - Web: 22, 80, 443
+    - Jenkins: 22, 80, 443, 8080, 50000
+    - Grafana: 22, 80, 443, 3000
+  - `outgoing`:
+    - Web: all access to the internet
+    - Jenkins: all access to the internet
+    - Grafana: all access to the internet
+- internet gateway
+- route table
 - route table association 
-- subnet
+- `subnet` - 10.0.1.0/24
 - vpc
 
 All instances have access to the Internet and can communicate with each other.
 
-// TODO: Add detail information about security groups & rules 
-
 ![Architecture](./src/iac/img1.png)
-
-// TODO: Add screenshot - aws management panel
-
-// TODO: Add screenshot - ping each instance & internet resources
+![Web panel](./src/iac/img2.png)
+![Internet access](./src/iac/img3.png)
