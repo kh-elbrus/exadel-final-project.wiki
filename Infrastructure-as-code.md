@@ -22,16 +22,19 @@ This is our built architecture. Our team execute the terraform code and uses the
 - three instance
   - `OS: Ubuntu 20.04` - Web App
   - `OS: CentOS` - Jenkins
+  - `OS: Ubuntu` - Jenkins Agent
   - `OS: CentOS` - Grafana
 - `eip` - elastic ip
 - `security group`
   - `incoming access`:
     - Web: 22, 80, 443
     - Jenkins: 22, 80, 443, 8080, 50000
+    - Jenkins agent: all
     - Grafana: 22, 80, 443, 3000
   - `outgoing`:
     - Web: all access to the internet
     - Jenkins: all access to the internet
+    - Jenkins agent: all access to the internet
     - Grafana: all access to the internet
 - internet gateway
 - route table
