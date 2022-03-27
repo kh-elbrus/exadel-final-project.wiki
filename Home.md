@@ -4,8 +4,7 @@
 
 ## Summary
 
-// TODO: [issue](https://github.com/kh-elbrus/exadel-final-project/issues/2)
-
+This final project applies all of the practical skills that were learned throughout the internship process. The main goal is to build the CI/CD process from scratch. This project is performed in a team of two people: `Elbrus` and `Muzaffarbek`. 
 
 ![Concept](./src/home/concept.png)
 
