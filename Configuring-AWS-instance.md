@@ -2,7 +2,7 @@
 
 ![Banner](https://www.ingrammicro.com.br/portal/wp-content/uploads/2019/10/banner-imnews-aws-e1571669988971-1030x405.png)
 
-### General 
+### Ansible
 
 By concept `dockerize all things` it's necessary to install docker and docker-compose to all servers that we have. In order to archive this goal trying to use ansible that will helps automate routine work. 
 
