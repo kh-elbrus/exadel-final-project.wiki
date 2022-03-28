@@ -2,5 +2,5 @@
   * [Introduction to Wagtail](https://github.com/kh-elbrus/exadel-final-project/wiki/Introduction-to-wagtail)
   * [Infrastructure as code](https://github.com/kh-elbrus/exadel-final-project/wiki/Infrastructure-as-code)
   * [Configuring AWS instances](https://github.com/kh-elbrus/exadel-final-project/wiki/Configuring-AWS-instance)
-  * [Continuous integration: setup & build & test](https://github.com/kh-elbrus/exadel-final-project/wiki/Continuous-integration:-setup-&-build-project)
+  * [Continuous integration: setup & build](https://github.com/kh-elbrus/exadel-final-project/wiki/Continuous-integration:-setup-&-build-project)
   * [Setupping & Configuring monitoring](https://github.com/kh-elbrus/exadel-final-project/wiki/Setupping-%26-Configuring-monitoring)
