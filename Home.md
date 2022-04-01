@@ -6,6 +6,12 @@
 
 This final project applies all of the practical skills that were learned throughout the internship process. The main goal is to build the CI/CD process from scratch. This project is performed in a team of two people: `Elbrus` and `Muzaffarbek`. 
 
+### Final Presentation
+
+Add -> [DevNOPES Presentation]()
+
+### Concept 
+
 ![Concept](./src/home/concept.png)
 
 ## Tasks
