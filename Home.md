@@ -19,17 +19,17 @@ This final project applies all of the practical skills that were learned through
 
 ## The main things to look out for 
 
-|   №   |                               ⚡ Requirement                                | 👀 Status |
-| :---: | :------------------------------------------------------------------------: | :------: |
-|   1   |                              Git integration                               |  `Done`  |
-|   2   |                           Setup/configure CI/CD                            |          |
-|   3   |                   Application/s should be containerized                    |  `Done`  |
-|   4   |               Scheduled backups for DB and all critical data               |  `Done`  |
-|   5   |                  Logging and monitoring for your services                  |          |
-|   6   |                                  Security                                  |          |
-|   7   |                     Use Kubernetes as an orchestration                     |          |
-|   8   | The project must be documented, step-by-step guides to deploy from scratch |          |
-|   9   |                        EXTRA: SonarQube integration                        |          |
+|   №   |                               ⚡ Requirement                                | 👀 Status  |
+| :---: | :------------------------------------------------------------------------: | :-------: |
+|   1   |                              Git integration                               |  `Done`   |
+|   2   |                           Setup/configure CI/CD                            |  `Done`   |
+|   3   |                   Application/s should be containerized                    |  `Done`   |
+|   4   |               Scheduled backups for DB and all critical data               |  `Done`   |
+|   5   |                  Logging and monitoring for your services                  | `planned` |
+|   6   |                                  Security                                  | `Planned` |
+|   7   |                     Use Kubernetes as an orchestration                     |  `Done`   |
+|   8   | The project must be documented, step-by-step guides to deploy from scratch |  `Done`   |
+|   9   |                        EXTRA: SonarQube integration                        | `Planned` |
 
 
 ## Questions? 
