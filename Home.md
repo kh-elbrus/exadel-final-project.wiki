@@ -8,7 +8,7 @@ This final project applies all of the practical skills that were learned through
 
 ### Final Presentation
 
-Add -> [DevNOPES Presentation]()
+[DevNOPES Presentation](https://www.canva.com/design/DAE8oT8Y36M/eZ0xNqcOhh5gDCxmIZcQBg/view?utm_content=DAE8oT8Y36M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) 
 
 ### Concept 
 
