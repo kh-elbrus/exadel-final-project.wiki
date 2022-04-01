@@ -4,5 +4,5 @@
   * [Configuring AWS instances](https://github.com/kh-elbrus/exadel-final-project/wiki/Configuring-AWS-instance)
   * [Continuous integration: setup & build](https://github.com/kh-elbrus/exadel-final-project/wiki/Continuous-integration---setup-&-build-project)
   * [Kubernetes: setup & test](https://github.com/kh-elbrus/exadel-final-project/wiki/Kubernetes:-setup-&-test)
-  * [Continuous delivery: deploy web app](https://github.com/kh-elbrus/exadel-final-project/wiki/Continuous-delivery:-deploy-web-app)
+  * [Continuous delivery: deploy web app](https://github.com/kh-elbrus/exadel-final-project/wiki/Continuous-delivery---deploy-web-app)
   * [Monitoring all services](https://github.com/kh-elbrus/exadel-final-project/wiki/Setupping-%26-Configuring-monitoring)
