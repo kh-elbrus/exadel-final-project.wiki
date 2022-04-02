@@ -75,7 +75,7 @@ pipeline {
     label 'agent-1'
   }
 
-  stages {
+    stages {
     stage('Setupping ENV file') {
         steps{
           script {
@@ -95,7 +95,7 @@ pipeline {
     }
     stage('Build docker image') {
       steps {
-        sh 'docker-compose build -t elbrus/exadel-final-project'
+        sh 'docker-compose build'
       }
     }
     stage('Running docker container') {
@@ -103,17 +103,21 @@ pipeline {
             sh 'docker-compose up -d'
         }
     }
-    stage('Testing Web App') {
+    stage('Testing Wagtail App'){
+      steps {
+        sh 'docker exec -i wagtail python manage.py test'
+      }
+    }
+    stage('Availability test') {
         steps {
             sh 'sleep 20'
             sh 'curl -I https://0.0.0.0 -k'
         }
     }
-  }
-}
+...
 ```
 
 Result:
 
-![CI](./src/jenkins/img3.png)
+![image](https://user-images.githubusercontent.com/32587640/161374653-7767c9dd-60e0-441f-9060-bc46a0e62d55.png)
 
