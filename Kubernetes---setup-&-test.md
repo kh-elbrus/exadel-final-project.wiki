@@ -83,7 +83,7 @@ Kubernetes Templates:
 
 ```sh
 az aks get-credentials --resource-group AKS_RG --name kube_master
-`` 
+```
 
 3. Download kubernetes config
 
