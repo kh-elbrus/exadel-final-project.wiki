@@ -210,6 +210,14 @@ $ az ad sp create-for-rbac --role="Monitoring Reader" --scopes="/subscriptions/x
 
 Download dashboard from [here](https://grafana.com/grafana/dashboards/10956) & import it with specified data source 
 
+15. Result
+
+![image](https://user-images.githubusercontent.com/32587640/161389783-76a145f3-7865-475e-8414-4231d321f0a4.png)
+![image](https://user-images.githubusercontent.com/32587640/161389790-f3c5708b-23d2-429a-9a8d-7bf945a76f85.png)
+![image](https://user-images.githubusercontent.com/32587640/161389812-6973db00-c6f4-4b7c-ae7d-5a9037775f08.png)
+![image](https://user-images.githubusercontent.com/32587640/161389831-1d146594-d67f-46b2-9f45-83df3986e4e9.png)
+![image](https://user-images.githubusercontent.com/32587640/161389761-dedc1e9b-802e-42f4-b111-8ed1a68b4a35.png)
+![image](https://user-images.githubusercontent.com/32587640/161389773-718189f9-f3bc-45fb-a2ba-7fa8535421fa.png)
 
 
 
