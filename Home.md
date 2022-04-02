@@ -32,7 +32,7 @@ This final project applies all of the practical skills that were learned through
 |   3   |                   Application/s should be containerized                    |  `Done`   |
 |   4   |               Scheduled backups for DB and all critical data               |  `Done`   |
 |   5   |                  Logging and monitoring for your services                  | `planned` |
-|   6   |                                  Security                                  | `Planned` |
+|   6   |                                  Security                                  |  `Done`   |
 |   7   |                     Use Kubernetes as an orchestration                     |  `Done`   |
 |   8   | The project must be documented, step-by-step guides to deploy from scratch |  `Done`   |
 |   9   |                        EXTRA: SonarQube integration                        | `Planned` |
