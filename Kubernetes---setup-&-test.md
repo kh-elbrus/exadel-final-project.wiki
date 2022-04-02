@@ -71,7 +71,28 @@ Kubernetes:
 
 ![image](https://user-images.githubusercontent.com/32587640/161371074-7546eb44-8a98-4f94-b76f-48d4c3004fd3.png)
 
+Kubernetes Support:
+
+![image](https://user-images.githubusercontent.com/32587640/161371121-b4eb58a6-f723-44e9-8bcc-926196bfeabd.png)
+
 Kubernetes Templates:
+
+![image](https://user-images.githubusercontent.com/32587640/161371096-a8d4fe2f-7796-4a1d-b666-b98e60fbd00a.png)
+
+2. Go to the Azure AKS Web Panel, execute a shell and run command:
+
+```sh
+az aks get-credentials --resource-group AKS_RG --name kube_master
+`` 
+
+3. Download kubernetes config
+
+![image](https://user-images.githubusercontent.com/32587640/161371231-777f8d5a-147d-44e1-ae73-ec36bff1c65c.png)
+
+4. Setup kube config in vscode 
+
+![image](https://user-images.githubusercontent.com/32587640/161371282-a4fbc2a1-10c3-457e-9d15-90b6401bfc0d.png)
+
 
 
 
