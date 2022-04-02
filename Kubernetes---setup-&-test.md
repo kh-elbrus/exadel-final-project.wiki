@@ -93,6 +93,9 @@ az aks get-credentials --resource-group AKS_RG --name kube_master
 
 ![image](https://user-images.githubusercontent.com/32587640/161371282-a4fbc2a1-10c3-457e-9d15-90b6401bfc0d.png)
 
+5. Result 
+
+![image](https://user-images.githubusercontent.com/32587640/161371428-31ae2178-6202-473c-8863-9c2e75c10389.png)
 
 
 
