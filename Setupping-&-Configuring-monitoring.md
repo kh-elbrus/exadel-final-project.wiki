@@ -120,13 +120,8 @@ Monitoring server and docker containers
 
 Created Demo user with view permission
 
-username: demo@demo.com
-password: N8$nRC^^$qZB
-
 ![Demo](./src/monitoring/img3.png)
 ![Demo](./src/monitoring/img4.png)
-
-👉 [You can login and view dashboards](http://3.233.17.161:3000/d/aB1PoNs7k/monitoring-grafana-server?orgId=1&refresh=5m&from=1648399971547&to=1648486371547)
 
 ### Kubernetes monitoring 
 
