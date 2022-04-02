@@ -42,6 +42,8 @@ This is our built architecture. Our team execute the terraform code and uses the
 - `subnet` - 10.0.1.0/24
 - vpc
 
+👉 [Terraform source code](https://github.com/kh-elbrus/exadel-final-project/tree/main/terraform)
+
 All instances have access to the Internet and can communicate with each other.
 
 ![Architecture](./src/iac/img1.png)
