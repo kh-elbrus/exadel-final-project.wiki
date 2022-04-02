@@ -5,4 +5,5 @@
   * [Continuous integration: setup, test & build](https://github.com/kh-elbrus/exadel-final-project/wiki/Continuous-integration--setup-&-test-&-build)
   * [Kubernetes: setup & test](https://github.com/kh-elbrus/exadel-final-project/wiki/Kubernetes---setup-&-test)
   * [Continuous delivery: deploy web app](https://github.com/kh-elbrus/exadel-final-project/wiki/Continuous-delivery---deploy-web-app)
-  * [Monitoring all services](https://github.com/kh-elbrus/exadel-final-project/wiki/Setupping-%26-Configuring-monitoring)
+  * [Monitoring Grafana & Kubernetes](https://github.com/kh-elbrus/exadel-final-project/wiki/Setupping-%26-Configuring-monitoring)
+  * [SonarQube: setup, test & integration](https://github.com/kh-elbrus/exadel-final-project/wiki/SonarQube---setup-&-test)
