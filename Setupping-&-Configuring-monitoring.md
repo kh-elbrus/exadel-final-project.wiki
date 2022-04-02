@@ -130,4 +130,86 @@ password: N8$nRC^^$qZB
 
 ### Kubernetes monitoring 
 
-// TODO: add kubs monitoring
+1. Setup Azure Kubernetes Cluster, the main thing is choose the Standard subscription, in this subscription includes monitoring
+
+![image](https://user-images.githubusercontent.com/32587640/161382357-9239c706-55e5-45fb-a51d-93a7bac9183a.png)
+
+2. Section with pods keep default
+
+3. Section Access enable AKS-managed Azure Active Directory 
+
+![image](https://user-images.githubusercontent.com/32587640/161382421-f3e6a680-286b-4407-887e-320dae533a53.png)
+
+4. Section with Networking enable http routing 
+
+![image](https://user-images.githubusercontent.com/32587640/161382470-c6e1aa4b-3f4f-45fb-a123-6281583abc25.png)
+
+5. Section Log analysis, we should create a new workspace & enable monitoring containers
+
+![image](https://user-images.githubusercontent.com/32587640/161382520-241c9226-d66c-4090-a8c7-fd0a7576a55a.png)
+
+6. Review & create! 
+
+7. Coping kube config into vscode 
+
+8. Install helm into machine 
+
+Go to the official Helm repo & download release for target system 
+
+```sh
+$ wget https://get.helm.sh/helm-v3.8.1-linux-amd64.tar.gz
+$ tar -zxvf helm-*
+$ mv linux-amd64/helm /usr/local/bin/helm
+```
+
+9. Installing Prometheus into k8s  
+
+```sh
+$ helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
+$ helm repo update
+$ helm repo list
+$ kubectl create ns prometheus
+$ helm install prometheus prometheus-community/kube-prometheus-stack -n prometheus
+$ kubectl get all -n prometheus
+```
+
+![image](https://user-images.githubusercontent.com/32587640/161382913-08851d9e-ca7a-4895-ac37-f37fe36cecb2.png)
+
+10. Get the username & password of grafana 
+
+```sh
+$ kubectl get secret -n prometheus prometheus-grafana -o=jsonpath='{.data.admin-user}' | base64 -d
+$ kubectl get secret -n prometheus prometheus-grafana -o=jsonpath='{.data.admin-password}' | base64 -d
+```
+
+11. Grafana & Prometheus port forwarding 
+
+```sh
+$ kubectl port-forward -n prometheus prometheus-grafana-5449b6ccc9-b4dv4 3000
+$ kubectl port-forward -n prometheus prometheus-prometheus-kube-prometheus-prometheus-0 9090
+```
+
+![image](https://user-images.githubusercontent.com/32587640/161383127-6c9d9e9d-0ab6-4362-a8d1-582ae4209923.png)
+
+
+12. Setupping Azure monitor data source
+
+Create a new app role and give access into resource group 
+
+```sh
+$ az ad sp create-for-rbac --role="Monitoring Reader" --scopes="/subscriptions/xxxxxx-xxxx-xxxx-xxxxx/resourceGroups/AKS_RG"
+```  
+
+![image](https://user-images.githubusercontent.com/32587640/161383166-f41dcd38-0fc5-4e1c-940c-7e239e45d21c.png)
+
+13. Setupping Auth creds of new app role into data source 
+
+![image](https://user-images.githubusercontent.com/32587640/161383277-e3a75053-773e-4d41-bcf1-7e7b6403d4fb.png)
+
+14. Import already existed dashboard from community 
+
+Download dashboard from [here](https://grafana.com/grafana/dashboards/10956) & import it with specified data source 
+
+
+
+
