@@ -1,4 +1,4 @@
-# Final DevOps Project wiki
+# DevOps wiki
 
 ![Banner](https://tadviser.ru/images/d/d0/Exadel1.png)
 
