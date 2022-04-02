@@ -204,7 +204,7 @@ $ az ad sp create-for-rbac --role="Monitoring Reader" --scopes="/subscriptions/x
 
 13. Setupping Auth creds of new app role into data source 
 
-![image](https://user-images.githubusercontent.com/32587640/161383277-e3a75053-773e-4d41-bcf1-7e7b6403d4fb.png)
+![image](https://user-images.githubusercontent.com/32587640/161385593-8374218f-e4bf-4134-82ae-d30edbdfdb0e.png)
 
 14. Import already existed dashboard from community 
 
