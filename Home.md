@@ -32,7 +32,7 @@ This project is done by a team of two people: `Elbrus` and `Muzaffarbek`.
 |   2   |                           Setup/configure CI/CD                            |  `Done`   |
 |   3   |                   Application/s should be containerized                    |  `Done`   |
 |   4   |               Scheduled backups for DB and all critical data               |  `Done`   |
-|   5   |                  Logging and monitoring for your services                  | `planned` |
+|   5   |                  Logging and monitoring for your services                  |  `Done`   |
 |   6   |                                  Security                                  |  `Done`   |
 |   7   |                     Use Kubernetes as an orchestration                     |  `Done`   |
 |   8   | The project must be documented, step-by-step guides to deploy from scratch |  `Done`   |
