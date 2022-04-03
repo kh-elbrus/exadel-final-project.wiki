@@ -17,7 +17,7 @@ This project is done by a team of two people: `Elbrus` and `Muzaffarbek`.
 
 ### Detailed diagram
 
-![Build CI_CD](https://user-images.githubusercontent.com/32587640/161434736-1d485403-e71a-41b8-955e-cd31efc11483.jpg)
+![Build CI_CD](https://user-images.githubusercontent.com/32587640/161434789-e8f229f9-abc2-4774-970f-019f805396d4.jpg)
 
 ## Tasks
 
