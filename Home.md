@@ -40,7 +40,7 @@ This project is done by a team of two people: `Elbrus` and `Muzaffarbek`.
 |   6   |                                  Security                                  |  `Done`   |
 |   7   |                     Use Kubernetes as an orchestration                     |  `Done`   |
 |   8   | The project must be documented, step-by-step guides to deploy from scratch |  `Done`   |
-|   9   |                        EXTRA: SonarQube integration                        | `Planned` |
+|   9   |                        EXTRA: SonarQube integration                        |  `Done`   |
 
 
 ## Questions? 
