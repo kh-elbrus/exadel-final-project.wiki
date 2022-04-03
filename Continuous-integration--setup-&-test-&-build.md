@@ -2,6 +2,10 @@
 
 ![Banner](https://www.vectorlogo.zone/logos/jenkins/jenkins-ar21.png)
 
+### Concept diagram 
+
+![Build CI](https://user-images.githubusercontent.com/32587640/161434576-4a5c3cfc-9b46-44de-b02d-9dfc1da2c7bf.jpg)
+
 ### Installing 
 
 Pull the LTS docker image release of Jenkins
