@@ -15,6 +15,10 @@ This project is done by a team of two people: `Elbrus` and `Muzaffarbek`.
 
 ![Concept](./src/home/concept.png)
 
+### Detailed diagram
+
+![Build CI_CD](https://user-images.githubusercontent.com/32587640/161434736-1d485403-e71a-41b8-955e-cd31efc11483.jpg)
+
 ## Tasks
 
 |   №   |                                                                                       🚩  Question                                                                                       |                   🔥 Answer                    |
