@@ -11,7 +11,7 @@ This project is done by a team of two people: `Elbrus` and `Muzaffarbek`.
 
 [DevNOPES Presentation](https://www.canva.com/design/DAE8oT8Y36M/eZ0xNqcOhh5gDCxmIZcQBg/view?utm_content=DAE8oT8Y36M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) 
 
-### Concept 
+### Concept diagram
 
 ![Concept](./src/home/concept.png)
 
