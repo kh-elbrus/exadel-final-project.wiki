@@ -2,10 +2,6 @@
 
 ![Banner](https://miro.medium.com/max/1002/1*ojRC6sUbUvxpM__j-3LFNA.png)
 
-### Concept diagram
-
-![Build CD](https://user-images.githubusercontent.com/32587640/161434628-7a9cf369-943b-47e6-b355-2a3d62eb79ea.jpg)
-
 ### Useful resources
 
 - [you need to learn Kubernetes RIGHT NOW!!](https://www.youtube.com/watch?v=7bA0gTroJjw&t=890s)
@@ -15,6 +11,10 @@
 - [Кубернетес на ОЧЕНЬ простом языке](https://www.youtube.com/watch?v=q_nj340pkQo&list=PLg5SS_4L6LYvN1RqaVesof8KAf-02fJSi)
 - [Continuous Delivery with Jenkins in Kubernetes engine](https://www.cloudskillsboost.google/focuses/1104?parent=catalog)
 - [How To Setup Jenkins On Kubernetes Cluster – Beginners Guide](https://devopscube.com/setup-jenkins-on-kubernetes-cluster/)
+
+### Concept diagram
+
+![Build CD](https://user-images.githubusercontent.com/32587640/161434628-7a9cf369-943b-47e6-b355-2a3d62eb79ea.jpg)
 
 ### Deploy
 
