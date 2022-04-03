@@ -2,6 +2,10 @@
 
 ![Banner](https://miro.medium.com/max/1002/1*ojRC6sUbUvxpM__j-3LFNA.png)
 
+### Concept diagram
+
+![Build CD](https://user-images.githubusercontent.com/32587640/161434628-7a9cf369-943b-47e6-b355-2a3d62eb79ea.jpg)
+
 ### Useful resources
 
 - [you need to learn Kubernetes RIGHT NOW!!](https://www.youtube.com/watch?v=7bA0gTroJjw&t=890s)
