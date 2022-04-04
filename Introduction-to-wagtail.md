@@ -4,7 +4,7 @@
 
 ### What is it
 
-Wagtail is an open source content management system built on Django, with a strong community and commercial support. It's focused on user experience, and offers precise control for designers and developers.
+Wagtail is an open-source content management system built on Django, with a strong community and commercial support. It's focused on user experience and offers precise control for designers and developers.
 
 ### Features
 
@@ -14,7 +14,7 @@ Wagtail is an open source content management system built on Django, with a stro
 - Fast out of the box, cache-friendly when you need it
 - Content API for 'headless' sites with de-coupled front-end
 - Runs on a Raspberry Pi or a multi-datacenter cloud platform
-- StreamField encourages flexible content without compromising structure
+- StreamField encourages flexible content without compromising the structure
 - Powerful, integrated search, using Elasticsearch or PostgreSQL
 - Excellent support for images and embedded content
 - Multi-site and multi-language ready
@@ -56,17 +56,17 @@ App structure:
 
 ### Containerize application 
 
-For configuring, setupping application & deploying into docker container, following decision was made:
+For configuring, set upping application & deploying into a docker container, following decision was made:
 
-- using `postgresql` as a main database
-- using `nginx` as a proxy with forward to web app
+- using `PostgreSQL` as the main database
+- using `Nginx` as a proxy with forward to web app
 - using `gunicorn` as a wsgi server
-- using `ssl` connection(self-signed)
-- using `cron job` for scheduling backup a database
+- using `SSL` connection(self-signed)
+- using `cron job` for scheduling backup of a database
 
 #### Postgresql 
 
-To start using postgresql it is necessary to create a service in the `docker-compose.yml` file:
+To start using PostgreSQL it is necessary to create a service in the `docker-compose.yml` file:
 
 ```
 ...
@@ -88,7 +88,7 @@ To start using postgresql it is necessary to create a service in the `docker-com
 ```
 
 There're a few interesting moments:
-- `image` - using official docker image
+- `image` - using the official docker image
 - `volumes` - created folder db_backup will store backups files
 - `env_file` - file that stores sensitive data 
 - `environment` - transfer environment variables to container
@@ -99,10 +99,10 @@ In order to configure and run the application, there are several steps to follow
 
 Step 1. Changing Dockerfile
 
-The most important parts is:
+The most important parts are:
 - creating user - `wagtail` that will have access to the `/vol/*`, `/app`
 - copping app files into docker container `/app`
-- creating new folders inside docker container `/vol/web/static` & `/vol/web/media` it's necessary to store all static & media files that will shared with nginx. 
+- creating new folders inside docker container `/vol/web/static` & `/vol/web/media` it's necessary to store all static & media files that will be shared with Nginx. 
 
 ```Dockerfile
 FROM python:3.8.1-slim-buster
@@ -140,7 +140,7 @@ The files of the application are stored in:
 - `./app/app/settings/dev.py`
 - `./app/app/settings/prod.py`
 
-In file `base.py` should setup database connection:
+In the file `base.py` should setup the database connection:
 
 ```py
 ...
@@ -154,9 +154,9 @@ DATABASES = {
     }
 }
 ```
-In this example used `os.environ.get` this means that the application will use the environment variables previously passed in the docker-compose file.
+In this example using `os.environ.get` means that the application will use the environment variables previously passed in the docker-compose file.
 
-After setupping database needed configure static & media files:
+After set upping database needed configure static & media files:
 
 ```py
 ...
@@ -177,9 +177,9 @@ MEDIA_ROOT = '/vol/web/media/'
 MEDIA_URL = '/media/'
 ```
 
-In the `STATIC_ROOT` & `MEDIA_ROOT` constants stored full path to folder that was created with Dockerfile
+In the `STATIC_ROOT` & `MEDIA_ROOT` constants stored full path to the folder that was created with Dockerfile
 
-In the file `dev.py` should grep SECRET_KEY and put it into .env file
+In the file, `dev.py` should grep SECRET_KEY and put it into the .env file
 
 ```py
 ...
@@ -189,11 +189,11 @@ SECRET_KEY = os.environ.get("DJ_SECRET_KEY")
 
 #### Nginx
 
-Step 1. Generate ssl certs(self-sign)
+Step 1. Generate SSL certs(self-sign)
 
 `openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout ./nginx/ssl/wagtail.key -out ./nginx/ssl/wagtail.crt`
 
-Step 2. Create new nginx configs
+Step 2. Create new Nginx configs
 
 The file `./nginx/config/nginx.conf` contains:
 
@@ -220,7 +220,7 @@ http {
 }
 ```
 
-Important part is the last line where it's including another new configuration file
+An important part is the last line where it's including another new configuration file
 
 The `./nginx/wagtail.conf`:
 
@@ -269,8 +269,8 @@ server {
 }
 ```
 
-This configuration means that any connection via http will automatically redirected to https.
-Also specified certs that nginx should use, path to static files and proxy url to our wagtail application.
+This configuration means that any connection via HTTP will automatically be redirected to HTTPS.
+Also specified certs that Nginx should use, the path to static files, and proxy URL to our wagtail application.
 
 Step 3. Create a Dockerfile
 
@@ -290,7 +290,7 @@ ADD ./config/nginx.conf /etc/nginx/nginx.conf
 ADD ./config/wagtail.conf /etc/nginx/conf.d/wagtail.conf
 ```
 
-In this file most important commands is - creation directories for ssl certs & copping nginx configs
+In this file, most important commands are - creation directories for SSL certs & copping Nginx configs
 
 #### Docker-Compose 
 
@@ -324,7 +324,7 @@ services:
 ...
 ```
 
-Build wagtail image will be via `./app/Dockerfile`, setupping volumes for rapid configuring application and getting access to static files, transfer to container postgres environment variables, and running migrations, collectstatic - it's will copping all static files to `/vol/web/static/` directory. Also using `gunicorn` as wsgi with 2 workers on 8000 port.
+Build wagtail image will be via `./app/Dockerfile`, set upping volumes for rapid configuring application and getting access to static files, transfer to container Postgres environment variables, and running migrations, collectstatic - it's will copping all static files to `/vol/web/static/` directory. Also using `gunicorn` as wsgi with 2 workers on 8000 port.
 
 Nginx:
 
@@ -347,7 +347,7 @@ Nginx:
 ...
 ```
 
-Build wagtail image will be via `./nginx/Dockerfile`, sharing static files to nginx container via `static_volume`.
+Build wagtail image will be via `./nginx/Dockerfile`, sharing static files to Nginx container via `static_volume`.
 
 Postgres:
 
@@ -370,7 +370,7 @@ volumes:
     static_volume:
 ```
 
-Created folder `db_backup` that will contain postgres database backups, transfer postgres environment variables.
+Created folder `db_backup` that will contain Postgres database backups, and transfer Postgres environment variables.
 
 After configuring the `docker-compose.yml` file, it's necessary to build & startup containers:
 
@@ -389,7 +389,7 @@ Step 1. Create a bash script `./scripts/db/postgres_backup.sh` that will backup 
 docker exec -i postgres sh -c "pg_dump -U postgres web-app | gzip > /db_backup/dump_`date +%d-%m-%Y"_"%H_%M_%S`.gz"
 ```
 
-Step 2. Create a bash script `./scripts/cron_job.sh` that will add cron job and restart service
+Step 2. Create a bash script `./scripts/cron_job.sh` that will add cron job and restart the service
 
 ```sh
 #!/bin/bash
